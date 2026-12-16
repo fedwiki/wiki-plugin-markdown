@@ -28,9 +28,9 @@
   "devDependencies": {
     "esbuild": "^0.28.0",
     "grunt-git-authors": "^3.2.0",
-    "isomorphic-dompurify": "^4.7.0",
-    "jsdom": "^31.0.1",
-    "marked": "^18.2.0"
+    "isomorphic-dompurify": "^4.10.0",
+    "jsdom": "^31.3.0",
+    "marked": "^18.4.2"
   },
   "license": "MIT",
   "repository": {
